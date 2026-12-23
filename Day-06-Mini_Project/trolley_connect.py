@@ -212,7 +212,7 @@ About_us = input("Do you want to know about us? (yes/no): ")
 if About_us.lower() == "yes":
     are_u_sure = input("Are you sure you want to know about us? (yes/no): ")
     if are_u_sure.lower() == "yes":
-        print("\n\nOK FINE!!!!!!\n\n Who are we? \n We're PyKart, an e-commerce platform built to make shopping easier.We believe in three things:\n 1. Customers are always right. Except when they're clearly not.\n 2. Shopping is therapy. \n 3. Technology makes life easier. Unless you forget your password.\n")
+        print("\n\nOK FINE!!!!!!\n\n Who are we? \n We're Trolleyconnect, an e-commerce platform built to make shopping easier.We believe in three things:\n 1. Customers are always right. Except when they're clearly not.\n 2. Shopping is therapy. \n 3. Technology makes life easier. Unless you forget your password.\n")
 else:
     print("\nGreat! thanks for not wasting our time.\nLet's get you shopping then.\n")
 
